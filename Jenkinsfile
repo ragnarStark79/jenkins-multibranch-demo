@@ -48,7 +48,7 @@ pipeline {
 
             steps {
 
-                echo 'Deploying application'
+                echo 'This is development branch pipeline'
 
             }
 
